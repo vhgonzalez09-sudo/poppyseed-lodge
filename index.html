@@ -7,23 +7,25 @@
 <meta name="description" content="Pre-arrival check-in for Teo at Poppyseed Lodge, 1717 Poppy Seed Lane, Austin, Texas.">
 <meta name="theme-color" content="#f6f0e6">
 <meta name="format-detection" content="telephone=no,address=no,email=no,date=no">
+<meta name="robots" content="noindex">
 <meta name="apple-mobile-web-app-title" content="Poppyseed">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Poppyseed Lodge · Pre-arrival check-in">
-<meta property="og:description" content="Teo · Presidential VIP Suite · December 9–13. Please complete check-in before arrival.">
+<meta property="og:description" content="Teo · Presidential VIP Suite · December 9–13. Welcome back. Please complete check-in before arrival.">
 <meta property="og:url" content="https://vhgonzalez09-sudo.github.io/poppyseed-lodge/">
 <meta property="og:image" content="https://vhgonzalez09-sudo.github.io/poppyseed-lodge/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Poppyseed Lodge guest portal: Welcome, Teo.">
+<meta property="og:image:alt" content="Poppyseed Lodge guest portal: Welcome back, Teo.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://vhgonzalez09-sudo.github.io/poppyseed-lodge/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 31V15a13 13 0 0 1 26 0v16z' fill='%23a9542f'/%3E%3Ctext x='16' y='26.5' font-family='Georgia,serif' font-style='italic' font-size='17' fill='%23f6f0e6' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="favicon-64.png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<link rel="preload" as="image" href="img/hill-bluebonnets.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="img/austin-congress-bridge.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&text=P&display=block" rel="stylesheet">
 <style>
 /* Poppyseed Lodge guest portal.
    A boutique bed and breakfast's pre-arrival check-in, played straight: warm paper, arched frames,
@@ -53,11 +55,9 @@ h1:focus,h2:focus{outline:none}
 .nos{margin:0;padding:12px;background:var(--ink);color:var(--paper);text-align:center;font-size:14px}
 
 /* brand lockup: arched monogram + letterspaced wordmark */
-.brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink)}
-.mono{flex:none;width:28px;height:34px;color:var(--terra)}
-.mono text{font:italic 500 19px var(--serif);fill:currentColor}
-.wm{display:flex;flex-direction:column;gap:5px;padding-left:.1em;font:600 16px/1 var(--serif);letter-spacing:.34em;text-transform:uppercase}
-.wm small{font:400 8.5px/1 var(--sans);letter-spacing:.42em;color:var(--mute)}
+.brand{display:inline-flex;align-items:center;color:var(--terra)}
+.pm{display:block;padding:0 .14em 0 .06em;font:400 62px/1 'Pinyon Script',var(--script);letter-spacing:0}
+.topbar .pm{font-size:46px}
 
 /* buttons + links */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:0 30px;border:1px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--paper);font:500 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .25s var(--ease),border-color .25s var(--ease),color .25s var(--ease)}
@@ -87,9 +87,10 @@ figcaption{display:flex;justify-content:space-between;align-items:baseline;flex-
 figcaption em{font:italic 400 15.5px/1.3 var(--serif);letter-spacing:0;text-transform:none;color:var(--ink2)}
 .panel{display:flex;flex-direction:column}
 .panel-in{flex:1;width:100%;max-width:452px;margin:0 auto;padding:clamp(32px,6vh,72px) clamp(22px,4vw,40px) 30px;display:flex;flex-direction:column;justify-content:center}
-.pbrand{margin-bottom:clamp(40px,7vh,72px)}
+.pbrand{margin-bottom:clamp(28px,5vh,64px)}
 .hello{position:relative}
 .vignette{position:absolute;right:-22px;top:-84px;width:112px;pointer-events:none}
+.hello h1{padding-right:76px}
 h1{margin:0;font:500 clamp(44px,4.6vw,62px)/1.02 var(--serif);letter-spacing:-.012em;text-wrap:balance}
 h1 em,h2 em{font-style:italic;font-weight:400}
 .lede{margin:18px 0 26px;color:var(--ink2)}
@@ -100,6 +101,14 @@ h1 em,h2 em{font-style:italic;font-weight:400}
 .res b{font:500 23px/1.05 var(--serif)}
 .res span{font-size:13px;color:var(--mute)}
 .res-d{display:flex;flex-direction:column;align-items:flex-end;gap:3px;text-align:right}
+.res{flex-wrap:wrap}
+.loyal{flex:1 0 100%;display:flex;align-items:center;gap:12px;margin:2px 0 0;padding-top:13px;border-top:1px dashed var(--line2);font-size:13px;line-height:1.45;color:var(--ink2)}
+.res .loyal span{font-size:inherit;color:inherit}
+.res .loyal b{font:600 13px/1.45 var(--sans);color:var(--ink)}
+.pips{flex:none;display:flex;align-items:center;gap:6px}
+.pips i{width:8px;height:8px;border-radius:50%;border:1px solid var(--ochre)}
+.pips i.on{background:var(--terra);border-color:var(--terra)}
+.pips i.g{border-radius:1px;transform:rotate(45deg) scale(.9);background:linear-gradient(135deg,#e7cf94,#b58c4c);border-color:var(--ochre)}
 .lab{display:flex;justify-content:space-between;gap:12px;margin:0 0 9px;font:500 13.5px/1.35 var(--sans);color:var(--ink)}
 .lab small{font-weight:400;color:var(--mute)}
 .in{display:block;width:100%;min-height:50px;padding:12px 15px;border:1px solid var(--line2);border-radius:3px;background:var(--field);color:var(--ink);font:400 16px/1.4 var(--sans);-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
@@ -113,6 +122,7 @@ textarea.in{min-height:104px;resize:vertical}
 .verified span{position:absolute;right:15px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.06em;color:var(--sage)}
 .verified span::before{content:"";width:15px;height:15px;border-radius:50%;background:var(--sage) var(--tick) center/8px no-repeat}
 .fine{margin:16px 0 0;font-size:12.5px;color:var(--mute);text-align:center}
+@media(min-width:860px) and (min-height:521px){#s0 .pfoot{position:sticky;bottom:0;z-index:2;background:var(--paper) var(--grain)}}
 .pfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding:18px clamp(22px,4vw,40px) 22px;border-top:1px solid var(--line);font:500 9.5px/1.6 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 
 /* check-in */
@@ -187,7 +197,7 @@ legend.lab{display:block;width:100%;padding:0}
 
 /* "your stay" card, with a scalloped lower edge */
 .stay{position:sticky;top:26px;padding:16px 18px 34px;background:var(--card) var(--grain);border:1px solid var(--line);border-bottom:0;-webkit-mask:radial-gradient(circle 6px at 50% 100%,#0000 96%,#000) 50% 100%/16px 100% repeat-x;mask:radial-gradient(circle 6px at 50% 100%,#0000 96%,#000) 50% 100%/16px 100% repeat-x}
-.stay .frame{flex:none;height:168px;padding:7px}
+.stay .frame{flex:none;height:196px;padding:7px}
 .stay .ph{transition:opacity .7s var(--ease)}
 .stay h3{margin:16px 0 2px;font:500 30px/1 var(--serif)}
 .stay .ss{margin:0 0 14px;font:italic 400 18px/1.3 var(--serif);color:var(--ink2)}
@@ -195,6 +205,7 @@ legend.lab{display:block;width:100%;padding:0}
 .stay dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:13px}
 .stay dt{color:var(--mute)}
 .stay dd{margin:0;text-align:right}
+.stay dd small{display:block;margin-top:2px;font-size:11.5px;color:var(--mute)}
 .hosts{display:flex;align-items:center;gap:8px}
 .duo{display:flex}
 .duo img{width:22px;height:22px;border-radius:50%;object-fit:cover;background:var(--paper2);box-shadow:0 0 0 2px var(--card)}
@@ -296,6 +307,13 @@ details.slip[open] summary::after{transform:rotate(45deg)}
 .res-pair figure:nth-child(2){margin-top:clamp(34px,6vw,84px)}
 .res-pair .cap2{flex-direction:column;align-items:flex-start;gap:3px}
 .res-side .cap2{text-align:left}
+.lodge-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.2vw,28px);align-items:start;margin-top:clamp(44px,6vw,80px)}
+.lodge-row figure{margin:0}
+.lodge-row figure:nth-child(even){margin-top:clamp(28px,4.5vw,64px)}
+.lodge-row .cap2{flex-direction:column;align-items:flex-start;gap:3px}
+.grounds{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(14px,2.2vw,28px);align-items:end;margin-bottom:clamp(56px,7vw,100px)}
+.grounds figure{margin:0}
+.grounds .cap2{flex-direction:column;align-items:flex-start;gap:3px}
 .res-side{width:min(100%,250px);margin:0}
 .amen-wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
 .amen-fig{margin:0;padding-top:22px}
@@ -352,10 +370,12 @@ details.slip[open] summary::after{transform:rotate(45deg)}
 .vignette{width:80px;top:-44px;right:-4px}
 .pfoot{justify-content:center;text-align:center}
 .tb-t>span{display:none}}
-@media(max-width:859px){.ab-head,.residents,.amen-wrap{grid-template-columns:minmax(0,1fr)}.quotes{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 calc(-1*max(4vw,18px));padding:0 max(4vw,18px) 6px;scroll-padding-inline:max(4vw,18px);scrollbar-width:none}.quotes::-webkit-scrollbar{display:none}.quote{flex:0 0 min(84%,400px);scroll-snap-align:start}.amen-fig{padding-top:0}.press{flex-direction:column;align-items:flex-start;gap:16px}.press .eyebrow{margin:0}.press ul{flex:none;width:100%;justify-content:flex-start;gap:16px 28px}}
+@media(max-width:859px){.lodge-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}.ab-head,.residents,.amen-wrap{grid-template-columns:minmax(0,1fr)}.quotes{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 calc(-1*max(4vw,18px));padding:0 max(4vw,18px) 6px;scroll-padding-inline:max(4vw,18px);scrollbar-width:none}.quotes::-webkit-scrollbar{display:none}.quote{flex:0 0 min(84%,400px);scroll-snap-align:start}.amen-fig{padding-top:0}.press{flex-direction:column;align-items:flex-start;gap:16px}.press .eyebrow{margin:0}.press ul{flex:none;width:100%;justify-content:flex-start;gap:16px 28px}}
 @media(min-width:621px) and (max-width:859px){.res-txt{display:grid;grid-template-columns:minmax(0,1fr) min(40%,250px);grid-template-rows:1fr auto auto;column-gap:32px;align-items:end}.res-txt>*{grid-column:1}.res-txt>p:not(.eyebrow){margin-bottom:0}.res-side{grid-column:2;grid-row:1/span 3;width:100%}}
 @media(max-width:620px){
 .amen{grid-template-columns:minmax(0,1fr)}
+.grounds{grid-template-columns:minmax(0,1fr);row-gap:26px}
+.grounds figure:nth-child(2){width:68%;justify-self:end}
 .fields{grid-template-columns:minmax(0,1fr)}
 .sched{grid-template-columns:repeat(2,minmax(0,1fr))}
 .scale{display:grid;grid-template-columns:repeat(5,44px);justify-content:space-between;row-gap:8px}
@@ -398,8 +418,8 @@ body>*:not(#printCard){display:none!important}
 <div class="visual">
 <div class="vbrand" data-brand></div>
 <figure class="archfig">
-<div class="frame"><div class="arch"><img class="ph" data-src="img/hill-bluebonnets.jpg" fetchpriority="high" alt="A field of bluebonnets under live oaks in the Texas Hill Country" style="object-position:50% 62%"></div></div>
-<figcaption><span>Texas Hill Country</span><em>Bluebonnets near Marble Falls</em></figcaption>
+<div class="frame"><div class="arch"><img class="ph" data-src="img/austin-congress-bridge.jpg" fetchpriority="high" alt="Downtown Austin towers above Lady Bird Lake, seen from the Congress Avenue Bridge" style="object-position:72% 50%"></div></div>
+<figcaption><span>Downtown Austin</span><em>From the Congress Avenue Bridge</em></figcaption>
 </figure>
 </div>
 <div class="panel">
@@ -407,14 +427,15 @@ body>*:not(#printCard){display:none!important}
 <div class="pbrand" data-brand></div>
 <div class="hello">
 <img class="vignette" data-src="img/poppy-sprig.webp" alt="">
-<p class="eyebrow">Guest portal</p>
-<h1 id="h-0" tabindex="-1">Welcome, <em>Teo.</em></h1>
+<p class="eyebrow">Poppyseed Lodge · Guest portal</p>
+<h1 id="h-0" tabindex="-1">Welcome back, <em>Teo.</em></h1>
 </div>
-<p class="lede">Your stay begins <b class="beginD">Wednesday, December 9</b>, and Charlie and Phoebe, our resident hosts, are expecting you. Before you arrive, we’ll ask Yoli a few quick questions so the suite is prepared exactly the way you like it. It takes about five minutes.</p>
+<p class="lede">Your second stay begins <b class="beginD">Wednesday, December 9</b>, and Charlie and Phoebe, our resident hosts, are expecting you. Before you arrive, we’ll ask Yoli a few quick questions so the suite is prepared exactly the way you like it. It takes about five minutes.</p>
 <div class="res">
 <img data-src="photos/teo-face.jpg" alt="Teo">
 <div class="who"><b>Teo</b><span>Presidential VIP Suite</span></div>
 <div class="res-d"><b class="tkRange">Dec 9 – 13</b><span class="tkN">4 nights</span></div>
+<p class="loyal"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i class="g"></i></span><span><b>Stay II.</b> Two more visits until Gold status.</span></p>
 </div>
 <label class="lab" for="code">Confirmation code</label>
 <div class="verified"><input class="in" id="code" value="PSL-1209-TEO" readonly><span>Verified</span></div>
@@ -422,31 +443,35 @@ body>*:not(#printCard){display:none!important}
 <p class="fine" id="saveNote">Answers stay on this device until you send them.</p>
 <p class="fine" id="restart" hidden><button type="button" class="link" id="start">Start again from the first section</button></p>
 </div>
-<div class="pfoot"><span>A V.H. Gonzalez Bed and Breakfast Property</span><button type="button" class="scrollcue" id="toAbout">About the lodge<svg viewBox="0 0 9 12" aria-hidden="true"><path d="M4.5 0v10.5M1 7.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></button></div>
+<div class="pfoot"><span>Part of the Gonzalez Collection</span><button type="button" class="scrollcue" id="toAbout">About the lodge<svg viewBox="0 0 9 12" aria-hidden="true"><path d="M4.5 0v10.5M1 7.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></button></div>
 </div>
 </section>
 
 <section class="about" id="about" aria-labelledby="h-about">
 <div class="wrap ab-in">
 <div class="ab-head">
-<div><p class="eyebrow">About the lodge · Est. 2023</p><h2 id="h-about">A restful haven for <em>discerning dogs.</em></h2></div>
-<p>Established in 2023 as a restful, safe haven for all dogs, Poppyseed Lodge offers every amenity of a top-tier bed and breakfast: hand-fluffed couches, a curated treat program, twice-daily guided walks and a backyard with opinions. From pickup to drop-off, every guest is lavished with attention, and most leave a little spoiled.</p>
+<div><p class="eyebrow">About the lodge · Est. 2023</p><h2 id="h-about">A temporary oasis for <em>discerning dogs.</em></h2></div>
+<p>Established in 2023, Poppyseed Lodge is a safe haven for dogs while their owners are away. Guests here live out the greatest comfort of their lives. We ask only that they come, relax and detach.</p>
 </div>
-<div class="press" aria-label="Press"><span class="eyebrow">As featured in</span><ul><li class="m1">Condé Nap <i>Traveler</i></li><li class="m2">Architectural Dogest</li><li class="m3">Vanity Fur</li><li class="m4">Bone Appétit</li></ul></div>
+<div class="press" aria-label="Press"><span class="eyebrow">As featured in</span><ul><li class="m1">Condé Nast <i>Traveler</i></li><li class="m2">Architectural Digest</li><li class="m3">Vanity Fair</li><li class="m4">Bon Appétit</li></ul></div>
 <div class="residents">
 <div class="res-pair">
-<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/resident-chair.jpg" loading="lazy" alt="A long-haired red retriever lounging in a cane armchair"></div></div><figcaption class="cap2"><span>Head of hospitality</span><em>Greets every guest at the door</em></figcaption></figure>
-<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/resident-sofa.jpg" loading="lazy" alt="A curly red doodle in a bandana resting on a leather sofa"></div></div><figcaption class="cap2"><span>Director of naps</span><em>Keeper of the good couch</em></figcaption></figure>
+<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/resident-chair.jpg" loading="lazy" alt="Phoebe, a long-haired red retriever, lounging in a cane armchair"></div></div><figcaption class="cap2"><span>Head of hospitality</span><em>Phoebe, who greets every guest at the door</em></figcaption></figure>
+<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/resident-sofa.jpg" loading="lazy" alt="Charlie, a curly red doodle in a bandana, resting on a leather sofa"></div></div><figcaption class="cap2"><span>Head of resource guarding</span><em>Charlie, right-hand dog to the property owner</em></figcaption></figure>
 </div>
 <div class="res-txt">
 <p class="eyebrow">The residents</p>
 <h3>Meet <em>Charlie &amp; Phoebe.</em></h3>
-<p>The lodge’s resident hosts greet every guest personally. They’ll show Teo the good couch, the best sunbeam and the stick collection, and they have agreed to share. Mostly.</p>
+<p>The lodge’s resident hosts greet every guest personally. They’ll show Teo how to navigate the lodge, where the humans leave their leftover scraps, and how to manipulate the staff into an extra treat.</p>
 <figure class="res-side">
 <div class="frame tall"><div class="arch"><video data-src="vid/social-hour.mp4" data-poster="vid/social-hour.jpg" muted loop playsinline preload="none" aria-label="Four dogs playing in the backyard"></video></div></div>
-<figcaption class="cap2"><span>Social hour</span><em>Weekdays, back lawn</em></figcaption>
+<figcaption class="cap2"><span>Social happy hour</span><em>Daily, back lawn</em></figcaption>
 </figure>
 </div>
+</div>
+<div class="grounds">
+<figure><div class="frame seg"><div class="arch"><img class="ph" data-src="img/terrace-day.jpg" loading="lazy" alt="Charlie lying on the backyard picnic table next to a tennis ball, Phoebe behind her" style="object-position:50% 60%"></div></div><figcaption class="cap2"><span>The terrace</span><em>Reserved seating for residents</em></figcaption></figure>
+<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/terrace-dusk.jpg" loading="lazy" alt="Charlie and Phoebe sitting together on the picnic table at dusk, under string lights"></div></div><figcaption class="cap2"><span>Evening service</span><em>Lights on, awaiting the guest</em></figcaption></figure>
 </div>
 <div class="greviews" aria-labelledby="h-reviews">
 <div class="gr-head"><div><p class="eyebrow">Guest reviews</p><h3 id="h-reviews">What our guests <em>have said.</em></h3></div><p><span class="stars" aria-hidden="true">★★★★★</span>5.0 average · Lightly translated from the original bark.</p></div>
@@ -456,21 +481,27 @@ body>*:not(#printCard){display:none!important}
 <div class="amen-wrap">
 <ul class="amen">
 <li><div><b>Door-to-door transfers</b><span>Complimentary pickup and drop-off.</span></div></li>
-<li><div><b>Guided walks</b><span>Twice daily, sniffing included.</span></div></li>
-<li><div><b>Social hour</b><span>Supervised play with Charlie and Phoebe.</span></div></li>
-<li><div><b>Turndown service</b><span>Nightly, with a candle that smells faintly of volcano (unlit).</span></div></li>
-<li><div><b>The good couch</b><span>Window-side, freshly fluffed, shared with the residents.</span></div></li>
+<li><div><b>Morning &amp; evening walks</b><span>Twice daily, sniffing included.</span></div></li>
+<li><div><b>Social happy hour</b><span>Supervised outdoor play with Charlie and Phoebe each day, times TBD.</span></div></li>
+<li><div><b>Turndown service</b><span>Every night, beds fluffed and blankets turned down.</span></div></li>
+<li><div><b>Lounge couches</b><span>Available upon request.</span></div></li>
 <li><div><b>Photo updates</b><span>Daily, requested or not.</span></div></li>
 </ul>
 <figure class="amen-fig">
-<div class="frame seg"><div class="arch"><video data-src="vid/good-couch.mp4" data-poster="vid/good-couch.jpg" muted loop playsinline preload="none" aria-label="A red retriever and a small black dog playing tug-of-war with a cushion on the patio couch"></video></div></div>
-<figcaption class="cap2"><span>The good couch</span><em>Throw-pillow negotiations, ongoing</em></figcaption>
+<div class="frame seg"><div class="arch"><video data-src="vid/good-couch.mp4" data-poster="vid/good-couch.jpg" muted loop playsinline preload="none" aria-label="Phoebe and a small black guest dog playing tug-of-war with a cushion on the patio couch"></video></div></div>
+<figcaption class="cap2"><span>Lounge couches</span><em>Throw-pillow negotiations, ongoing</em></figcaption>
 </figure>
+</div>
+<div class="lodge-row">
+<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/lodge-car.jpg" loading="lazy" alt="Phoebe sitting in the driver’s seat of a car"></div></div><figcaption class="cap2"><span>Door-to-door transfers</span><em>Your driver, Phoebe</em></figcaption></figure>
+<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/lodge-coats.jpg" loading="lazy" alt="Charlie and Phoebe in matching pink coats and booties on the picnic table"></div></div><figcaption class="cap2"><span>Robes &amp; slippers</span><em>Complimentary, and matching</em></figcaption></figure>
+<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/lodge-boots.jpg" loading="lazy" alt="Charlie in a knit hat, a hoodie and yellow rain boots, with Phoebe on the couch behind her"></div></div><figcaption class="cap2"><span>Rainy-day wardrobe</span><em>Boots provided</em></figcaption></figure>
+<figure><div class="frame tall"><div class="arch"><img class="ph" data-src="img/lodge-treats.jpg" loading="lazy" alt="Charlie, Phoebe and a small black guest dog looking up at the camera, waiting for treats"></div></div><figcaption class="cap2"><span>Treat service</span><em>Guests queue at five</em></figcaption></figure>
 </div>
 <div class="ab-cta"><button type="button" class="btn" id="enter2"><span class="bl">Begin check-in</span><svg class="ar" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16.5M12.5 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></button></div>
 </div>
 <footer class="wrap foot" style="border-top:1px solid var(--line)">
-<p><span class="addr">Poppyseed Lodge · 1717 Poppy Seed Lane · Austin, Texas</span>A V.H. Gonzalez Bed and Breakfast Property. Hill Country photograph by Carol M. Highsmith, Library of Congress. Botanical plates from <i>The American Flora</i> (1855) and <i>Curtis’s Botanical Magazine</i> (1788). All public domain, via <a class="link" href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>. Press mentions are, regrettably, fictional.</p>
+<p><span class="addr">Poppyseed Lodge · 1717 Poppy Seed Lane · Austin, Texas</span>© 2026 The Gonzalez Collection, LLC. Austin photograph by Ajay Suresh, <a class="link" href="https://commons.wikimedia.org/wiki/File:Downtown_Austin_Skyline_-_Ann_W._Richards_Congress_Avenue_Bridge_(54987518915).jpg" target="_blank" rel="noopener">CC BY 4.0</a>, cropped and warmed. Botanical plates from <i>The American Flora</i> (1855) and <i>Curtis’s Botanical Magazine</i> (1788), public domain, via <a class="link" href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>. Guest review portraits are public-domain (CC0) stand-ins. Press mentions are, regrettably, fictional.</p>
 </footer>
 </section>
 
@@ -488,11 +519,12 @@ body>*:not(#printCard){display:none!important}
 <dl>
 <div><dt>Dates</dt><dd class="tkRange">Dec 9 – 13</dd></div>
 <div><dt>Length</dt><dd class="tkN">4 nights</dd></div>
-<div><dt>Hosts</dt><dd class="hosts"><span class="duo"><img data-src="img/host-chair.jpg" loading="lazy" alt=""><img data-src="img/host-sofa.jpg" loading="lazy" alt=""></span>Charlie &amp; Phoebe</dd></div>
+<div><dt>Status</dt><dd>Returning guest<small>Gold in two more visits</small></dd></div>
+<div><dt>Hosts</dt><dd class="hosts"><span class="duo"><img data-src="img/host-sofa.jpg" loading="lazy" alt=""><img data-src="img/host-chair.jpg" loading="lazy" alt=""></span>Charlie &amp; Phoebe</dd></div>
 <div><dt>Rate</dt><dd>$0.00</dd></div>
 </dl>
 <p class="eyebrow incl-h">Included</p>
-<ul class="incl"><li>Complimentary pickup and drop-off</li><li>Two guided walks daily</li><li>Social hour with Charlie and Phoebe</li><li>Nightly turndown with a candle that smells faintly of volcano (unlit)</li></ul>
+<ul class="incl"><li>Complimentary pickup and drop-off</li><li>Morning and evening walks</li><li>Social happy hour with Charlie and Phoebe</li><li>Nightly turndown service</li></ul>
 </aside>
 </div>
 <div class="bar" id="bar">
@@ -504,7 +536,7 @@ body>*:not(#printCard){display:none!important}
 </div>
 </div>
 <footer class="wrap foot">
-<p><span class="addr">Poppyseed Lodge · 1717 Poppy Seed Lane · Austin, Texas</span>A V.H. Gonzalez Bed and Breakfast Property. Hill Country photograph by Carol M. Highsmith, Library of Congress. Botanical plates from <i>The American Flora</i> (1855) and <i>Curtis’s Botanical Magazine</i> (1788). All public domain, via <a class="link" href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>. Guest photography courtesy of Yoli; resident footage by the management.</p>
+<p><span class="addr">Poppyseed Lodge · 1717 Poppy Seed Lane · Austin, Texas</span>© 2026 The Gonzalez Collection, LLC. Austin photograph by Ajay Suresh, <a class="link" href="https://commons.wikimedia.org/wiki/File:Downtown_Austin_Skyline_-_Ann_W._Richards_Congress_Avenue_Bridge_(54987518915).jpg" target="_blank" rel="noopener">CC BY 4.0</a>, cropped and warmed. Botanical plates from <i>The American Flora</i> (1855) and <i>Curtis’s Botanical Magazine</i> (1788), public domain, via <a class="link" href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>. Guest photography courtesy of Yoli; resident footage by the management.</p>
 <button type="button" class="link" id="clear">Start over</button>
 </footer>
 </div>
@@ -540,7 +572,7 @@ body>*:not(#printCard){display:none!important}
 <details class="slip" id="slipBox"><summary>Review your responses</summary><div id="review"></div></details>
 <p class="fine links"><button type="button" class="link" id="edit">Edit responses</button><span aria-hidden="true">·</span><button type="button" class="link" id="print">Print a copy</button></p>
 </div>
-<div class="pfoot"><span>1717 Poppy Seed Lane · Austin, Texas</span><span>A V.H. Gonzalez Bed and Breakfast Property</span></div>
+<div class="pfoot"><span>1717 Poppy Seed Lane · Austin, Texas</span><span>Part of the Gonzalez Collection</span></div>
 </div>
 </section>
 <div class="print-only" id="printCard"></div>
@@ -562,9 +594,9 @@ const A=p=>(/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$|^$/.test(location.host
 /* Guest reviews on the About section. To add a photo: drop it in photos/ and set photo:'photos/name.jpg'.
    With no photo, the card shows the guest's initial in an arched frame. */
 const REVIEWS=[
-{q:'The couch was exactly as soft as advertised. I reviewed it extensively, mostly lying down.',n:'Biscuit',d:'Golden retriever · 3 nights',photo:''},
-{q:'Charlie and Phoebe made me feel like family. Phoebe also implied she’s the better napper, which I dispute.',n:'Mochi',d:'Shih Tzu · Returning guest',photo:''},
-{q:'Came for the walks. Stayed for the turndown treat. Left with one of the innkeeper’s socks.',n:'Bowie',d:'Doodle · 4 nights',photo:''}];
+{q:'The room was just as advertised: relaxing, comforting, and a great place to detach.',n:'Porky',d:'Golden retriever · 3 nights',photo:'photos/guest-porky.jpg'},
+{q:'Charlie and Phoebe opened up their home and made me feel like part of the family. Well, mostly Phoebe. Charlie was kind of on edge the whole time.',n:'Gerty',d:'Shih Tzu · Returning guest',photo:'photos/guest-gerty.jpg'},
+{q:'Where do I begin? It was all amazing. But the best and most underrated part was the owner, Victor, who made my stay and relaxation a top priority. Would recommend.',n:'Balto',d:'Doodle · 4 nights',photo:'photos/guest-balto.jpg'}];
 
 /* One entry per section. r = short label used in the review and the text that gets sent. */
 const STEPS=[
@@ -573,35 +605,34 @@ const STEPS=[
 {k:'checkout',t:'date',l:'Departure',v:'2026-12-13'},
 {k:'address',t:'text',l:'Pickup address',p:'Street address and gate code, if any',ac:'street-address'},
 {k:'pickupTime',t:'text',l:'Best time for pickup',r:'Pickup time',p:'e.g. Wednesday, around 6pm'},
-{k:'packed',t:'many',l:'Packed and by the door',r:'Packed',h:'Tap what’s coming with him. We’ll supply the rest.',o:['Food','Bowls','Leash and harness','Bed or blanket','The favorite toy','Medications','Poop bags']}]},
-{tab:'Travel',h:'Your travel <em>itinerary</em>',s:'So our team can reassure Teo that you’re in the sky.',f:[
-{k:'flightOut',t:'text',l:'Outbound flight',p:'Airline, flight number, departure time'},
-{k:'flightBack',t:'text',l:'Return flight',p:'Airline, flight number, landing time'},
+{k:'packed',t:'many',l:'Packed and by the door',r:'Packed',h:'Tap what’s coming with him. We’ll supply the rest.',o:['Food','Bowls','Leash and harness','Bed or blanket','Crate','The favorite toy','Medications','Poop bags']}]},
+{tab:'Travel',h:'Human owner <em>itinerary</em>',s:'So our team can provide Teo updates when you’re in the sky and not responding to his texts.',f:[
+{k:'flightOut',t:'text',l:'Departure time',r:'Flying out',p:'e.g. Wednesday, 7:45am'},
+{k:'flightBack',t:'text',l:'Landing time',r:'Landing',p:'e.g. Sunday, 4:10pm'},
 {k:'reunion',t:'one',l:'When you land',r:'Reunion',h:'Complimentary either way.',o:['Bring Teo home','Curbside reunion at the airport, Teo included','Let’s decide closer to the date']}]},
-{tab:'Daily rhythm',h:'The daily <em>rhythm</em>',s:'Two guided walks and two meals a day, served without judgment.',ph:'picnic',f:[
+{tab:'Routine',h:'Teo’s <em>routine</em>',s:'Meals, walks and treats, exactly the way he’s used to them.',ph:'picnic',f:[
 {k:'sched',t:'sched',l:'His usual schedule',h:'Approximate is fine. He’ll correct us.',o:[['walkAM','Morning walk'],['breakfast','Breakfast'],['dinner','Dinner'],['walkPM','Evening walk']]},
 {k:'food',t:'text',w:1,l:'Food and portion',p:'Brand, amount, and any topper he expects'},
 {k:'treats',t:'text',w:1,l:'Treat preferences',r:'Treats',p:'Favorites, off-limits, the ultimate bribe'},
 {k:'treatsOfficial',t:'step',l:'Treats per day, officially',r:'Treats a day (official)'},
 {k:'treatsReal',t:'step',l:'Treats per day, actually',r:'Treats a day (actual)'}]},
-{tab:'Rest',h:'Rest &amp; <em>alone time</em>',s:'Where he naps, where he waits, and what he has to say about it. Charlie and Phoebe will show him around.',f:[
-{k:'naps',t:'many',l:'Favorite nap spots',r:'Nap spots',h:'Select all that apply.',o:['The couch','A sunbeam','His own bed','Your bed, uninvited','The clean laundry, specifically']},
-{k:'alone',t:'one',l:'Longest comfortable time alone',r:'Time alone',o:['1–2 hours','3–4 hours','Half a workday','He’s basically a lighthouse keeper']},
-{k:'awaySpot',t:'text',w:1,l:'When we step out, he should stay',r:'While we’re out',p:'e.g. gated kitchen, crate, free roam'},
-{k:'crate',t:'one',l:'Crate',o:['Loves it','With a bribe','Door open only','No crate, please']},
+{tab:'Rest',h:'Rest &amp; <em>alone time</em>',s:'Every dog gets tired, and Teo is no exception. When it’s time to rest, here’s what we should know.',f:[
+{k:'naps',t:'many',l:'Favorite nap spots',r:'Nap spots',h:'Select all that apply.',o:['The couch','His own bed','My bed','The clean laundry','A private room, all to himself','Wherever you’re about to sit']},
+{k:'alone',t:'one',l:'Longest comfortable time alone',r:'Time alone',o:['1–2 hours','3–4 hours','Half a workday','He’s a homebody and will not exit']},
+{k:'awaySpot',t:'one',l:'If we leave the property for a few hours, he should stay',r:'While we’re out',o:['In his own room','In the living room, on his own','In a crate','Free roam with Charlie and Phoebe']},
 {k:'bark',t:'many',l:'He barks',r:'Barks',h:'Select all that apply.',o:['At the door','At other dogs','At delivery drivers','When left alone','Never. He’s a monk.']}]},
-{tab:'Wellness',h:'Health &amp; <em>wellness</em>',s:'Medications, allergies and who to call. The one section where we are not joking.',n:'<b>Kept on file:</b> ASPCA Animal Poison Control, <a class="link" href="tel:+18884264435"><b>(888) 426-4435</b></a>, available 24 hours. A consultation fee may apply.',f:[
+{tab:'Wellness',h:'Health &amp; <em>wellness</em>',s:'Medications, allergies and who to call.',n:'<b>Kept on file:</b> ASPCA Animal Poison Control, <a class="link" href="tel:+18884264435"><b>(888) 426-4435</b></a>, available 24 hours. A consultation fee may apply.',f:[
 {k:'meds',t:'area',l:'Medications or allergies',r:'Medications and allergies',p:'What, how much, when, and how he takes it (in cheese?)'},
 {k:'vet',t:'text',l:'Veterinarian',p:'Name and phone'},
 {k:'contact',t:'text',l:'Emergency contact',p:'Name and phone'}]},
 {tab:'Quirks',h:'Quirks &amp; <em>things to watch</em>',s:'Every guest has a few. We’d rather hear about them now, and so would Charlie and Phoebe.',ph:'patio',f:[
 {k:'dogs',t:'one',l:'With other dogs, he is',r:'With other dogs',o:['Instant best friends','Polite, then playful','Needs a slow intro','Happiest as the only guest']},
-{k:'todos',t:'many',l:'Favorite things',h:'Select all that apply.',o:['Fetch','Zoomies','Long sniffy walks','Car rides, window down','Belly rubs','Patio hangs','Tug of war','Judging other dogs']},
+{k:'todos',t:'many',l:'Favorite things',h:'Select all that apply.',o:['Fetch','Zoomies','Long sniffy walks','Car rides, window down','Belly rubs','Patio hangs','Tug of war','Judging other dogs','Annoying Menelike Deresse']},
 {k:'escape',t:'one',l:'Is he an escape artist?',r:'Escape artist',o:['Not at all','Door-darter','Fence-tester','Houdini. Count him twice.']},
 {k:'socks',t:'one',l:'Will he find all the socks?',r:'Socks',o:['He has no interest','A few','Every sock in the house','Socks are just the beginning']},
 {k:'counter',t:'one',l:'Counter surfer?',r:'Counter surfer',o:['Never','Only if unattended','Assume everything is within reach']},
 {k:'quirks',t:'area',l:'Anything else to look out for',r:'Also',p:'Fears (fireworks? vacuums? hats?), things he’ll try to eat, the thing he does at 3am'}]},
-{tab:'Sign',h:'Sign the <em>guest book</em>',s:'Please review our house rules, then sign.',ph:'cake',x:['Check-in begins at pickup. Check-out is whenever your flight lands.','Belly rubs are complimentary and unlimited.','Throw pillows are decorative. Please inform the guest.','Charlie and Phoebe have seniority on the couch.','Management reserves the right to share the bed.','Daily photo updates are included, requested or not.'],f:[
+{tab:'Sign',h:'Sign the <em>guest book</em>',s:'Please review our house rules, then sign.',ph:'cake',x:['Complimentary early check-in and late check-out.','Belly rubs are unlimited.','Charlie and Phoebe have seniority on the couch.','Management reserves the right to share the bed.','Daily photo updates are included, requested or not.'],f:[
 {k:'sig',t:'text',w:1,big:1,l:'Signature',p:'Type your full name',ac:'name'},
 {k:'paw',t:'check',l:'Teo has placed his paw on this agreement (or was in the room)',r:'Paw on agreement'}]}];
 const LAST=STEPS.length,DONE=LAST+1,R=['I','II','III','IV','V','VI','VII','VIII','IX','X'];
@@ -610,9 +641,9 @@ const KEY='poppyseed-teo-v2';
 const $=id=>document.getElementById(id);
 const setAll=(c,t)=>document.querySelectorAll('.'+c).forEach(e=>e.textContent=t);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const BRAND=`<span class="brand"><svg class="mono" viewBox="0 0 28 34" aria-hidden="true"><path d="M1 33.5V14a13 13 0 0 1 26 0v19.5M.5 33.5h27" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M4 33.5V14.3a10 10 0 0 1 20 0v19.2" fill="none" stroke="currentColor" stroke-width=".6" opacity=".55"/><text x="14" y="28.5" text-anchor="middle">P</text></svg><span class="wm">Poppyseed<small>Lodge · Austin</small></span></span>`;
+const BRAND=`<span class="brand" role="img" aria-label="Poppyseed Lodge"><span class="pm" aria-hidden="true">P</span></span>`;
 document.querySelectorAll('[data-brand]').forEach(e=>e.innerHTML=BRAND);
-$('quotes').innerHTML=REVIEWS.map(r=>`<li class="quote"><span class="stars" aria-label="Five stars">★★★★★</span><blockquote><p>“${esc(r.q)}”</p></blockquote><div class="gwho"><span class="pic">${r.photo?`<img src="${A(r.photo)}" alt="${esc(r.n)}">`:esc(r.n[0])}</span><div><b>${esc(r.n)}</b><span>${esc(r.d)}</span></div></div></li>`).join('');
+$('quotes').innerHTML=REVIEWS.map(r=>`<li class="quote"><span class="stars" aria-label="Five stars">★★★★★</span><blockquote><p>“${esc(r.q)}”</p></blockquote><div class="gwho"><span class="pic">${r.photo?`<img src="${A(r.photo)}" loading="lazy" alt="${esc(r.n)}">`:esc(r.n[0])}</span><div><b>${esc(r.n)}</b><span>${esc(r.d)}</span></div></div></li>`).join('');
 
 /* form markup */
 const fields=STEPS.flatMap(s=>s.f);
@@ -709,7 +740,9 @@ $('printCard').innerHTML=`<header class="pc-h">${BRAND}<div><p class="eyebrow">P
 function save(){if(!canSave)return;try{localStorage.setItem(KEY,JSON.stringify({v:st,s:stamped,p:far}))}catch(e){}}
 function flashSaved(){if(!booted||!canSave||step<1||step>LAST)return;const s=$('saved');s.classList.add('on');clearTimeout(svT);svT=setTimeout(()=>s.classList.remove('on'),1800)}
 function update(){st=collect();ticket();ranges();marks();if(stamped)fillSlip();save();flashSaved()}
-function stayPhoto(n){const p='photos/'+((STEPS[n-1]&&STEPS[n-1].ph)||'bluebonnets')+'.jpg',im=$('stayPh');if(im.dataset.src!==p){im.dataset.src=p;loadImg(im,p)}}
+/* where Teo's face sits in each photo, so the arch crops around it */
+const FACE={bluebonnets:'50% 12%',picnic:'50% 18%',patio:'50% 18%',cake:'50% 14%'};
+function stayPhoto(n){const k=(STEPS[n-1]&&STEPS[n-1].ph)||'bluebonnets',p='photos/'+k+'.jpg',im=$('stayPh');im.style.objectPosition=FACE[k]||'50% 20%';if(im.dataset.src!==p){im.dataset.src=p;loadImg(im,p)}}
 const label=(id,t)=>{$(id).querySelector('.bl').textContent=t};
 
 /* navigation */
